@@ -1,0 +1,18 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "phototoword",
+  "outputfilename": "PhotosToWord",
+  "frontend:install": "",
+  "frontend:build": "",
+  "author": {
+    "name": "",
+    "email": ""
+  },
+  "info": {
+    "companyName": "PhotosToWord",
+    "productName": "照片排版神器",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright © 2026",
+    "comments": "图片批量排版导出 Word/PDF"
+  }
+}

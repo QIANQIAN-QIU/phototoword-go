@@ -1,0 +1,11 @@
+# Build outputs
+/build/
+
+# Wails generated bindings (frontend calls window.go directly)
+/frontend/wailsjs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
